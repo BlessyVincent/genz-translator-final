@@ -1,0 +1,50 @@
+# you can test streamlit app using the below jargons 
+Single-word slang
+
+“Sheesh”
+
+“Bet”
+
+“Stan”
+
+“Sus”
+
+“GOAT”
+
+Short phrases
+
+“No cap”
+
+“Lowkey obsessed”
+
+“Highkey stressed”
+
+“That fit is fire”
+
+“Big yikes”
+
+Emoji-heavy lines
+
+“😭 I’m dead rn”
+
+“👀 Spill the tea”
+
+“🔥 This song slaps”
+
+Full sentences / mini-conversations
+
+“Bro, that party was lit fr fr.”
+
+“I can’t even with this homework—it’s a whole vibe kill.”
+
+“Stop ghosting me, fam. Hit me back.”
+
+“No cap, that new movie had me shook.”
+
+Mixed slang + internet acronyms
+
+“TFW you’re lowkey vibing but highkey tired.”
+
+“IDK why she’s so salty about it.”
+
+“OMG that snack was bussin’.”
